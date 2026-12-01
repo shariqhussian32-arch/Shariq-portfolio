@@ -12,3 +12,4 @@ if (yearElement) {
 
 // Console message
 console.log("Portfolio website loaded successfully!");
+
