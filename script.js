@@ -1,12 +1,14 @@
 
-// Automatically display the current year
 
+// Welcome message
+alert("Welcome to Shariq's Portfolio!");
+
+// Current year
 const yearElement = document.getElementById("year");
 
 if (yearElement) {
     yearElement.textContent = new Date().getFullYear();
 }
 
-// Welcome message in browser console
-
-console.log("Welcome to Shariq's Portfolio!");
+// Console message
+console.log("Portfolio website loaded successfully!");
